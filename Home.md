@@ -1,4 +1,8 @@
 # Welcome to the blockly-sgljs wiki!
 [examples](examples)
-[api reference](SGL.JS-reference)
+
+[commands](commands)
+
+[javascript api reference](SGL.JS-reference)
+
 

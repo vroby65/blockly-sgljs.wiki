@@ -56,6 +56,9 @@ Checks the collision between two surfaces by comparing their coordinates.
 
 Checks the collision between two surfaces by comparing their coordinates and also verifying the image pixels (more precise but slower).
 
+
+
+
 ## graphics
 
 ### cls(target, color)
@@ -106,6 +109,9 @@ Draws an empty circle on the surface.
 
 Draws a filled circle on the surface.
 
+
+
+
 ## text
 
 ### setfont(font)
@@ -119,6 +125,9 @@ Sets the font (default is Arial).
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/837c7440-6331-48bf-a2b4-7da00e879830)
 
 Prints text on the surface.
+
+
+
 
 ## mouse
 
@@ -140,6 +149,9 @@ Returns the y-coordinate of the mouse.
 
 Returns the pressed mouse button.
 
+
+
+
 ## touch
 
 ### touchX(index)
@@ -160,6 +172,9 @@ Returns the y-coordinate of the touch (supports multi-touch).
 
 Returns the touch input (supports multi-touch).
 
+
+
+
 ## keyboard
 
 ### key(KEY)
@@ -167,6 +182,9 @@ Returns the touch input (supports multi-touch).
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/14a802b8-5a1a-4076-b2c5-f7e4d1666bed)
 
 Returns the key state and supports multiple key presses simultaneously.
+
+
+
 
 ## sound
 

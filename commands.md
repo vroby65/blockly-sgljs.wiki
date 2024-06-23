@@ -4,21 +4,39 @@
 
 display
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/29ea457a-3a17-47d4-bee3-d4b0044067ca)
+
 setdisplay(width, height)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/cab5e821-1f9f-4b3b-be70-70603427d419)
 
 setfps(fps)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/d9f3d2d4-cba2-4bdb-8b5d-a19820023a38)
+
 createsurface(width, height)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/35a94824-9d00-4bed-ad10-6058f9b4603f)
 
 loadsurface(filepath)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/d68f040e-e8fa-453c-b945-50e99555ea3f)
+
 blt(target, xdest, ydest, wdest, hdest, surface, xsource, ysource, wsource, hsource)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/635825aa-5263-4e8b-9f8e-0c8ae1811c7d)
 
 paste(target, x, y, surface, angle, zoom, alpha)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/a5b2597a-5cfb-48c4-8366-e3b1c14a5273)
+
 hit(surfaceA, xA, yA, surfaceB, xB, yB, xA2, yA2, xB2, yB2)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/a1356ba5-c161-4e98-97e6-7c1723a097d2)
+
 hitpp(surfaceA, xA, yA, surfaceB, xB, yB, xA2, yA2, xB2, yB2)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/68730abe-172a-44dd-a42f-e3220cc0669a)
 
 ## graphics
 

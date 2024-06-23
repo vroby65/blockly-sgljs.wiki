@@ -56,7 +56,11 @@ Checks the collision between two surfaces by comparing their coordinates.
 
 Checks the collision between two surfaces by comparing their coordinates and also verifying the image pixels (more precise but slower).
 
+&nbsp;
 
+&nbsp;
+
+&nbsp;
 
 
 ## graphics
@@ -109,8 +113,11 @@ Draws an empty circle on the surface.
 
 Draws a filled circle on the surface.
 
+&nbsp;
 
+&nbsp;
 
+&nbsp;
 
 ## text
 
@@ -126,8 +133,11 @@ Sets the font (default is Arial).
 
 Prints text on the surface.
 
+&nbsp;
 
+&nbsp;
 
+&nbsp;
 
 ## mouse
 
@@ -149,8 +159,11 @@ Returns the y-coordinate of the mouse.
 
 Returns the pressed mouse button.
 
+&nbsp;
 
+&nbsp;
 
+&nbsp;
 
 ## touch
 
@@ -172,8 +185,11 @@ Returns the y-coordinate of the touch (supports multi-touch).
 
 Returns the touch input (supports multi-touch).
 
+&nbsp;
 
+&nbsp;
 
+&nbsp;
 
 ## keyboard
 
@@ -183,8 +199,11 @@ Returns the touch input (supports multi-touch).
 
 Returns the key state and supports multiple key presses simultaneously.
 
+&nbsp;
 
+&nbsp;
 
+&nbsp;
 
 ## sound
 

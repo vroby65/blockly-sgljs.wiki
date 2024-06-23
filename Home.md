@@ -1,4 +1,3 @@
 # Welcome to the blockly-sgljs wiki!
+[api reference](sgl.js reference)
 
-[sgl.js reference](javascript API reference)
-[Vai alla Home](Home)

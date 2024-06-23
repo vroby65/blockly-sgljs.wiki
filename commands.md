@@ -60,25 +60,65 @@ Checks the collision between two surfaces by comparing their coordinates and als
 
 cls(target, color)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/31e96bc3-30ac-4c7d-91b6-21c654e61329)
+
+Clears the content of the surface and fills it with the chosen color.
+
 putpixel(target, x, y, color)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/d4b58882-e674-48fe-bcdf-0ef90fc0f0e2)
+
+Draws a point of the chosen color on the surface.
 
 getpixel(target, x, y)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/da638864-a2cf-4eb8-ba7f-024ccf70a054)
+
+Reads the color of a point on the surface.
+
 line(target, xs, ys, xd, yd, color)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/9e0b4310-61c8-48b2-9f36-901007915cfd)
+
+Draws a line on the surface.
 
 box(target, x, y, w, h, color)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/2b24a1fc-1f87-4de0-adfa-f9a261e6b255)
+
+Draws an empty rectangle on the surface.
+
 bar(target, x, y, w, h, color)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/68c6a389-4892-426d-ac1d-07495f47d666)
+
+Draws a filled rectangle on the surface.
 
 circle(target, vx, vy, r, color)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/dfed5e81-22d2-4b50-bafa-d80e89f918c2)
+
+Draws an empty circle on the surface.
+
 fillcircle(target, vx, vy, r, color)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/5dfbf032-cfea-4f53-a55b-280627a7476b)
+
+Draws a filled circle on the surface.
 
 ## text
 
 setfont(font)
 
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/77cefe55-91d9-4868-bf10-d6144f905962)
+
+Sets the font (default is Arial).
+
 text(target, x, y, size, color, text)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/837c7440-6331-48bf-a2b4-7da00e879830)
+
+Prints text on the surface.
 
 ## mouse
 

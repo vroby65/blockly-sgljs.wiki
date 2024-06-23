@@ -58,49 +58,49 @@ Checks the collision between two surfaces by comparing their coordinates and als
 
 ## graphics
 
-cls(target, color)
+### cls(target, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/31e96bc3-30ac-4c7d-91b6-21c654e61329)
 
 Clears the content of the surface and fills it with the chosen color.
 
-putpixel(target, x, y, color)
+### putpixel(target, x, y, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/d4b58882-e674-48fe-bcdf-0ef90fc0f0e2)
 
 Draws a point of the chosen color on the surface.
 
-getpixel(target, x, y)
+### getpixel(target, x, y)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/da638864-a2cf-4eb8-ba7f-024ccf70a054)
 
 Reads the color of a point on the surface.
 
-line(target, xs, ys, xd, yd, color)
+### line(target, xs, ys, xd, yd, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/9e0b4310-61c8-48b2-9f36-901007915cfd)
 
 Draws a line on the surface.
 
-box(target, x, y, w, h, color)
+### box(target, x, y, w, h, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/2b24a1fc-1f87-4de0-adfa-f9a261e6b255)
 
 Draws an empty rectangle on the surface.
 
-bar(target, x, y, w, h, color)
+### bar(target, x, y, w, h, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/68c6a389-4892-426d-ac1d-07495f47d666)
 
 Draws a filled rectangle on the surface.
 
-circle(target, vx, vy, r, color)
+### circle(target, vx, vy, r, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/dfed5e81-22d2-4b50-bafa-d80e89f918c2)
 
 Draws an empty circle on the surface.
 
-fillcircle(target, vx, vy, r, color)
+### fillcircle(target, vx, vy, r, color)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/5dfbf032-cfea-4f53-a55b-280627a7476b)
 
@@ -108,13 +108,13 @@ Draws a filled circle on the surface.
 
 ## text
 
-setfont(font)
+### setfont(font)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/77cefe55-91d9-4868-bf10-d6144f905962)
 
 Sets the font (default is Arial).
 
-text(target, x, y, size, color, text)
+### text(target, x, y, size, color, text)
 
 ![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/837c7440-6331-48bf-a2b4-7da00e879830)
 
@@ -122,27 +122,62 @@ Prints text on the surface.
 
 ## mouse
 
-mouseX
+### mouseX
 
-mouseY
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/a6006baf-393c-437e-9441-0ce29f990a18)
 
-mouseB
+Returns the x-coordinate of the mouse.
+
+### mouseY
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/5f1c831d-e38e-4163-a410-802a7bd3524d)
+
+Returns the y-coordinate of the mouse.
+
+### mouseB
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/c632f82b-7d95-49d7-b1af-a98a4fd906fe)
+
+Returns the pressed mouse button.
 
 ## touch
 
-touchX(index)
+### touchX(index)
 
-touchY(index)
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/4838786e-9b98-4105-9945-8976fce79307)
 
-touchB(index)
+Returns the x-coordinate of the touch (supports multi-touch).
+
+### touchY(index)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/ba154f22-6d97-49d6-a60d-15fcf3ac616e)
+
+Returns the y-coordinate of the touch (supports multi-touch).
+
+### touchB(index)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/f2ce9568-74cb-4ffd-b492-83a6e484401a)
+
+Returns the touch input (supports multi-touch).
 
 ## keyboard
 
-key(KEY)
+### key(KEY)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/14a802b8-5a1a-4076-b2c5-f7e4d1666bed)
+
+Returns the key state and supports multiple key presses simultaneously.
 
 ## sound
 
-loadsound(filepath)
+### loadsound(filepath)
 
-playsound(sound)
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/fda0cf36-5491-4852-b2fd-d39b49be940d)
 
+Loads a sound from the URL. Supports WAV, MP3, MP4, and Ogg Vorbis formats (formats depend on the browser).
+
+### playsound(sound)
+
+![immagine](https://github.com/vroby65/blockly-sgljs/assets/6366632/3cf5d35d-6967-4881-8be7-6af1d3bf256e)
+
+Plays a sound.

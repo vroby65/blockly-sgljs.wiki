@@ -10,4 +10,8 @@
 # mouse
 ![image](https://github.com/vroby65/blockly-sgljs/assets/6366632/6e006664-4260-423d-92c5-0ff17722e8d5)
 
+# keyboard
+![image](https://github.com/vroby65/blockly-sgljs/assets/6366632/027d7875-9774-4a50-a4fa-a62fa817672f)
+
+
 
